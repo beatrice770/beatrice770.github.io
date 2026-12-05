@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beatrice Maina — Programming Student &amp; Web Hosting Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+
+  <!-- Navigation -->
+  <header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/90 backdrop-blur">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6">
+      <a href="#top" class="flex items-center gap-2.5 text-lg font-bold tracking-tight text-slate-900">
+        <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-blue-600 text-xs font-extrabold text-white">BM</span>
+        <span>Beatrice Maina</span>
+      </a>
+
+      <nav class="hidden items-center gap-7 text-sm font-medium text-slate-600 md:flex">
+        <a href="#skills" class="hover:text-blue-600 transition-colors">Skills</a>
+        <a href="#projects" class="hover:text-blue-600 transition-colors">Projects</a>
+        <a href="#hosting" class="hover:text-blue-600 transition-colors">Web Hosting</a>
+        <a href="#contact" class="rounded-lg bg-blue-600 px-4 py-2 text-white hover:bg-blue-700 transition-colors">Contact Me</a>
+      </nav>
+
+      <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="inline-flex items-center justify-center rounded-lg p-2 text-slate-600 hover:bg-slate-100 md:hidden">
+        <i data-lucide="menu" class="h-5 w-5"></i>
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="hidden border-t border-slate-200 bg-white px-4 py-3 md:hidden">
+      <div class="flex flex-col gap-3 text-sm font-medium text-slate-700">
+        <a href="#skills" class="py-1 hover:text-blue-600">Skills</a>
+        <a href="#projects" class="py-1 hover:text-blue-600">Projects</a>
+        <a href="#hosting" class="py-1 hover:text-blue-600">Web Hosting</a>
+        <a href="#contact" class="mt-1 inline-block rounded-lg bg-blue-600 px-4 py-2 text-center text-white">Contact Me</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="top" class="hero-grid-bg bg-slate-950 text-white">
+    <div class="mx-auto max-w-6xl px-4 py-20 sm:px-6 sm:py-28">
+      <div class="max-w-3xl">
+        <div class="mb-6 inline-flex items-center gap-2 rounded-full border border-blue-500/30 bg-blue-500/10 px-3.5 py-1.5 text-xs font-medium text-blue-300">
+          <span class="h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          Programming Student &bull; Web Development &amp; Hosting
+        </div>
+        <h1 class="text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl">
+          Building &amp; Hosting Reliable Web Applications
+        </h1>
+        <p class="mt-6 text-lg leading-relaxed text-slate-300 sm:text-xl">
+          Hi, I'm <strong class="text-white">Beatrice Maina</strong>—a programming student focused on clean front-end design, MongoDB &amp; Mongoose data modeling, and dependable web hosting setups for real-world projects.
+        </p>
+        <div class="mt-8 flex flex-wrap gap-4">
+          <a href="#projects" class="inline-flex items-center gap-2 rounded-lg bg-blue-600 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-blue-600/25 hover:bg-blue-500 transition-colors">
+            Explore Rentsmart Housing
+            <i data-lucide="arrow-right" class="h-4 w-4"></i>
+          </a>
+          <a href="#contact" class="inline-flex items-center gap-2 rounded-lg border border-slate-700 bg-slate-900/70 px-6 py-3 text-sm font-semibold text-slate-200 hover:border-slate-500 hover:bg-slate-800 transition-colors">
+            Get in Touch
+          </a>
+        </div>
+      </div>
+
+      <!-- Highlights Bar -->
+      <div class="mt-16 grid grid-cols-2 gap-6 border-t border-slate-800 pt-10 sm:grid-cols-4">
+        <div>
+          <p class="text-2xl font-bold text-white sm:text-3xl">4</p>
+          <p class="mt-1 text-xs font-medium uppercase tracking-wider text-slate-400">Core Tech Skills</p>
+        </div>
+        <div>
+          <p class="text-2xl font-bold text-white sm:text-3xl">Rentsmart</p>
+          <p class="mt-1 text-xs font-medium uppercase tracking-wider text-slate-400">Featured Housing App</p>
+        </div>
+        <div>
+          <p class="text-2xl font-bold text-white sm:text-3xl">HTTPS</p>
+          <p class="mt-1 text-xs font-medium uppercase tracking-wider text-slate-400">Secure Hosting Setup</p>
+        </div>
+        <div>
+          <p class="text-2xl font-bold text-white sm:text-3xl">Available</p>
+          <p class="mt-1 text-xs font-medium uppercase tracking-wider text-slate-400">Projects &amp; Internships</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Skills -->
+  <section id="skills" class="mx-auto max-w-6xl px-4 py-20 sm:px-6">
+    <div class="max-w-2xl">
+      <p class="text-sm font-semibold uppercase tracking-wider text-blue-600">Technical Stack</p>
+      <h2 class="mt-2 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">Core Skills &amp; Technologies</h2>
+      <p class="mt-3 text-slate-600">Hands-on skills I use to design, build, connect, and host responsive web applications.</p>
+    </div>
+
+    <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="card-hover rounded-2xl border border-slate-200 bg-white p-6">
+        <div class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-orange-50 text-orange-600">
+          <i data-lucide="code-2" class="h-5 w-5"></i>
+        </div>
+        <h3 class="mt-5 text-lg font-semibold text-slate-900">HTML5</h3>
+        <p class="mt-2 text-sm leading-relaxed text-slate-600">Semantic page structure, accessible forms, clean document hierarchy, and SEO-ready markup.</p>
+      </div>
+
+      <div class="card-hover rounded-2xl border border-slate-200 bg-white p-6">
+        <div class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-blue-50 text-blue-600">
+          <i data-lucide="layout" class="h-5 w-5"></i>
+        </div>
+        <h3 class="mt-5 text-lg font-semibold text-slate-900">CSS3</h3>
+        <p class="mt-2 text-sm leading-relaxed text-slate-600">Responsive Flexbox and Grid layouts, mobile-first styling, and clean visual polish.</p>
+      </div>
+
+      <div class="card-hover rounded-2xl border border-slate-200 bg-white p-6">
+        <div class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-amber-50 text-amber-600">
+          <i data-lucide="terminal" class="h-5 w-5"></i>
+        </div>
+        <h3 class="mt-5 text-lg font-semibold text-slate-900">JavaScript</h3>
+        <p class="mt-2 text-sm leading-relaxed text-slate-600">Interactive DOM updates, form validation, filtering logic, and dynamic client-side behavior.</p>
+      </div>
+
+      <div class="card-hover rounded-2xl border border-slate-200 bg-white p-6">
+        <div class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-50 text-emerald-600">
+          <i data-lucide="database" class="h-5 w-5"></i>
+        </div>
+        <h3 class="mt-5 text-lg font-semibold text-slate-900">MongoDB &amp; Mongoose</h3>
+        <p class="mt-2 text-sm leading-relaxed text-slate-600">Schema design, data validation, and CRUD operations for persistent application data.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects -->
+  <section id="projects" class="border-y border-slate-200 bg-white py-20">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <div class="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
+        <div>
+          <p class="text-sm font-semibold uppercase tracking-wider text-blue-600">Portfolio Work</p>
+          <h2 class="mt-2 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">Featured Projects</h2>
+        </div>
+
+        <div class="flex flex-wrap gap-2">
+          <button type="button" data-category="all" class="project-filter-btn rounded-full border border-blue-600 bg-blue-600 px-4 py-1.5 text-xs font-semibold text-white transition-colors">All</button>
+          <button type="button" data-category="fullstack" class="project-filter-btn rounded-full border border-slate-200 bg-white px-4 py-1.5 text-xs font-semibold text-slate-700 hover:border-slate-300 transition-colors">Full-Stack</button>
+          <button type="button" data-category="hosting" class="project-filter-btn rounded-full border border-slate-200 bg-white px-4 py-1.5 text-xs font-semibold text-slate-700 hover:border-slate-300 transition-colors">Web Hosting</button>
+        </div>
+      </div>
+
+      <div class="mt-10 grid gap-8 md:grid-cols-2">
+        <!-- Rentsmart Housing -->
+        <article data-category="fullstack" class="project-card card-hover flex flex-col justify-between rounded-2xl border border-slate-200 bg-slate-50/60 p-8">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="inline-block rounded-md bg-blue-50 px-2.5 py-1 text-xs font-semibold text-blue-700">Featured Project</span>
+              <span class="text-xs font-medium text-slate-500">Full-Stack Web App</span>
+            </div>
+            <h3 class="mt-4 text-2xl font-bold text-slate-900">Rentsmart Housing</h3>
+            <p class="mt-3 text-sm leading-relaxed text-slate-600">
+              A housing and rental management web application designed to help tenants discover listings and allow property managers to organize rental units and inquiries cleanly.
+            </p>
+            <div class="mt-5 flex flex-wrap gap-2">
+              <span class="rounded-full bg-white border border-slate-200 px-3 py-1 text-xs font-medium text-slate-700">HTML5</span>
+              <span class="rounded-full bg-white border border-slate-200 px-3 py-1 text-xs font-medium text-slate-700">CSS3</span>
+              <span class="rounded-full bg-white border border-slate-200 px-3 py-1 text-xs font-medium text-slate-700">JavaScript</span>
+              <span class="rounded-full bg-white border border-slate-200 px-3 py-1 text-xs font-medium text-slate-700">MongoDB / Mongoose</span>
+            </div>
+          </div>
+          <div class="mt-7 flex flex-wrap gap-3">
+            <button type="button" class="open-project-modal inline-flex items-center gap-2 rounded-lg bg-blue-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-blue-700 transition-colors">
+              View Project Details
+              <i data-lucide="external-link" class="h-4 w-4"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Web Hosting & Deployment Portfolio -->
+        <article data-category="hosting" class="project-card card-hover flex flex-col justify-between rounded-2xl border border-slate-200 bg-slate-50/60 p-8">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="inline-block rounded-md bg-emerald-50 px-2.5 py-1 text-xs font-semibold text-emerald-700">Infrastructure</span>
+              <span class="text-xs font-medium text-slate-500">Deployment &amp; Hosting</span>
+            </div>
+            <h3 class="mt-4 text-2xl font-bold text-slate-900">Managed Web Hosting Setup</h3>
+            <p class="mt-3 text-sm leading-relaxed text-slate-600">
+              End-to-end hosting workflow covering custom domain DNS records, SSL/HTTPS certificates, responsive static site delivery, and MongoDB Atlas database connections.
+            </p>
+            <div class="mt-5 flex flex-wrap gap-2">
+              <span class="rounded-full bg-white border border-slate-200 px-3 py-1 text-xs font-medium text-slate-700">SSL / HTTPS</span>
+              <span class="rounded-full bg-white border border-slate-200 px-3 py-1 text-xs font-medium text-slate-700">DNS &amp; Domains</span>
+              <span class="rounded-full bg-white border border-slate-200 px-3 py-1 text-xs font-medium text-slate-700">Cloud DB Hosting</span>
+            </div>
+          </div>
+          <div class="mt-7">
+            <button type="button" data-service="Web Hosting Setup" class="select-service-btn inline-flex items-center gap-2 rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-900 hover:bg-slate-100 transition-colors">
+              Inquire About Hosting
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Web Hosting Capabilities -->
+  <section id="hosting" class="bg-slate-900 py-20 text-white">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <div class="max-w-2xl">
+        <p class="text-sm font-semibold uppercase tracking-wider text-blue-400">Web Hosting Services</p>
+        <h2 class="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">From code to live, hosted website</h2>
+        <p class="mt-3 text-slate-400">Practical hosting and deployment support for personal sites, student projects, and small businesses.</p>
+      </div>
+
+      <div class="mt-12 grid gap-8 md:grid-cols-3">
+        <div class="rounded-2xl border border-slate-800 bg-slate-950/60 p-7 flex flex-col justify-between">
+          <div>
+            <i data-lucide="globe" class="h-6 w-6 text-blue-400"></i>
+            <h3 class="mt-4 text-lg font-semibold">Static Website Hosting</h3>
+            <p class="mt-2 text-sm text-slate-400">Fast, responsive HTML, CSS, and JavaScript sites deployed with automatic HTTPS and custom domains.</p>
+          </div>
+          <button type="button" data-service="Static Website Hosting" class="select-service-btn mt-6 w-full rounded-lg border border-slate-700 bg-slate-900 px-4 py-2 text-sm font-semibold text-white hover:bg-slate-800 transition-colors">
+            Request Static Hosting
+          </button>
+        </div>
+
+        <div class="rounded-2xl border border-blue-500/60 bg-slate-950/80 p-7 flex flex-col justify-between">
+          <div>
+            <i data-lucide="server" class="h-6 w-6 text-blue-400"></i>
+            <h3 class="mt-4 text-lg font-semibold">Full-Stack &amp; MongoDB Hosting</h3>
+            <p class="mt-2 text-sm text-slate-400">Complete deployment for JavaScript web apps connected to MongoDB &amp; Mongoose with environment security.</p>
+          </div>
+          <button type="button" data-service="Full-Stack & MongoDB Hosting" class="select-service-btn mt-6 w-full rounded-lg bg-blue-600 px-4 py-2 text-sm font-semibold text-white hover:bg-blue-500 transition-colors">
+            Request Full-Stack Hosting
+          </button>
+        </div>
+
+        <div class="rounded-2xl border border-slate-800 bg-slate-950/60 p-7 flex flex-col justify-between">
+          <div>
+            <i data-lucide="shield-check" class="h-6 w-6 text-blue-400"></i>
+            <h3 class="mt-4 text-lg font-semibold">Domain, SSL &amp; Maintenance</h3>
+            <p class="mt-2 text-sm text-slate-400">DNS configuration, SSL certificate setup, routine backups, and ongoing site updates.</p>
+          </div>
+          <button type="button" data-service="Domain, SSL & Maintenance" class="select-service-btn mt-6 w-full rounded-lg border border-slate-700 bg-slate-900 px-4 py-2 text-sm font-semibold text-white hover:bg-slate-800 transition-colors">
+            Request Maintenance
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="mx-auto max-w-4xl px-4 py-20 sm:px-6">
+    <div class="rounded-2xl border border-slate-200 bg-white p-8 shadow-sm sm:p-10">
+      <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
+        <div>
+          <p class="text-sm font-semibold uppercase tracking-wider text-blue-600">Contact</p>
+          <h2 class="mt-1 text-3xl font-bold tracking-tight text-slate-900">Let's work together</h2>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <a href="mailto:beatricemaina667@gmail.com" class="inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-slate-50 px-3.5 py-2 text-sm font-medium text-slate-800 hover:border-blue-400 hover:text-blue-600 transition-colors">
+            <i data-lucide="mail" class="h-4 w-4 text-blue-600"></i>
+            beatricemaina667@gmail.com
+          </a>
+          <button id="copy-email-btn" type="button" class="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-100 transition-colors">
+            <i data-lucide="copy" class="h-3.5 w-3.5"></i>
+            Copy
+          </button>
+        </div>
+      </div>
+      <p id="copy-feedback" class="mt-2 hidden text-xs font-medium text-emerald-600">Email copied to clipboard!</p>
+
+      <form id="contact-form" class="mt-8 grid gap-5 sm:grid-cols-2">
+        <div>
+          <label for="inquiry-name" class="block text-sm font-medium text-slate-700">Your Name</label>
+          <input id="inquiry-name" type="text" required placeholder="Your full name" class="mt-1.5 w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+        </div>
+        <div>
+          <label for="inquiry-email" class="block text-sm font-medium text-slate-700">Your Email</label>
+          <input id="inquiry-email" type="email" required placeholder="you@example.com" class="mt-1.5 w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20" />
+        </div>
+        <div class="sm:col-span-2">
+          <label for="inquiry-topic" class="block text-sm font-medium text-slate-700">Topic / Service</label>
+          <select id="inquiry-topic" class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20">
+            <option value="Web Hosting Setup">Web Hosting Setup</option>
+            <option value="Static Website Hosting">Static Website Hosting</option>
+            <option value="Full-Stack & MongoDB Hosting">Full-Stack &amp; MongoDB Hosting</option>
+            <option value="Domain, SSL & Maintenance">Domain, SSL &amp; Maintenance</option>
+            <option value="Rentsmart Housing / Collaboration">Rentsmart Housing / Collaboration</option>
+          </select>
+        </div>
+        <div class="sm:col-span-2">
+          <label for="inquiry-notes" class="block text-sm font-medium text-slate-700">Message</label>
+          <textarea id="inquiry-notes" rows="3" placeholder="Tell me about your website, hosting needs, or project..." class="mt-1.5 w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20"></textarea>
+        </div>
+        <div class="sm:col-span-2">
+          <button type="submit" class="inline-flex items-center justify-center gap-2 rounded-lg bg-blue-600 px-6 py-3 text-sm font-semibold text-white hover:bg-blue-700 transition-colors">
+            Send Message
+            <i data-lucide="send" class="h-4 w-4"></i>
+          </button>
+        </div>
+      </form>
+      <div id="form-feedback" class="hidden" role="status"></div>
+    </div>
+  </section>
+
+  <!-- Rentsmart Housing Project Modal -->
+  <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/70 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="w-full max-w-lg rounded-2xl bg-white p-6 shadow-xl sm:p-8">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <span class="inline-block rounded-md bg-blue-50 px-2.5 py-1 text-xs font-semibold text-blue-700">Featured Project</span>
+          <h3 id="modal-title" class="mt-2 text-2xl font-bold text-slate-900">Rentsmart Housing</h3>
+        </div>
+        <button id="close-project-modal" type="button" aria-label="Close modal" class="rounded-lg p-1.5 text-slate-400 hover:bg-slate-100 hover:text-slate-700">
+          <i data-lucide="x" class="h-5 w-5"></i>
+        </button>
+      </div>
+      <p class="mt-4 text-sm leading-relaxed text-slate-600">
+        Rentsmart Housing is a web application built to streamline property listings and tenant-landlord communication, backed by structured MongoDB collections via Mongoose schemas.
+      </p>
+      <ul class="mt-4 space-y-2 text-sm text-slate-700">
+        <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-blue-600"></i> Responsive property listing UI with HTML5 &amp; CSS3</li>
+        <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-blue-600"></i> Interactive search and client-side validation in JavaScript</li>
+        <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-blue-600"></i> Mongoose schema modeling for properties and inquiries</li>
+      </ul>
+      <div class="mt-6 flex justify-end">
+        <a href="#contact" id="modal-contact-link" class="rounded-lg bg-blue-600 px-4 py-2 text-sm font-semibold text-white hover:bg-blue-700 transition-colors" onclick="document.getElementById('project-modal').classList.add('hidden');document.getElementById('project-modal').classList.remove('flex');">
+          Ask About Rentsmart
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 bg-white py-8">
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-4 text-sm text-slate-500 sm:flex-row sm:px-6">
+      <p>&copy; 2026 Beatrice Maina &bull; beatricemaina667@gmail.com</p>
+      <div class="flex gap-6">
+        <a href="#skills" class="hover:text-slate-900">Skills</a>
+        <a href="#projects" class="hover:text-slate-900">Projects</a>
+        <a href="#hosting" class="hover:text-slate-900">Web Hosting</a>
+        <a href="#contact" class="hover:text-slate-900">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
